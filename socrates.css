@@ -1,0 +1,81 @@
+body{
+    background-color: rgb(247, 217, 84);
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    width: 765px;
+}
+.socrates{
+    background-color: rgb(240, 180, 158);
+    width: 190px;
+    text-decoration: underline;
+}
+.introSoc{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+    font-weight: normal;
+}
+.MetodosSoc{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+    font-weight: normal;
+}
+.sofistas{
+    background-color: deepskyblue;
+    width: 168px;
+    text-decoration: underline;
+    margin-top: 100px;
+}
+.QnSof{
+      font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+    font-weight: normal;
+}
+.CaractSof{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+    font-weight: normal;
+}
+.ContribucionesSof{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+    font-weight: normal;
+}
+.QnSoc{
+    background-color: antiquewhite;
+    width: 350px;
+    float: left;
+}
+.MetFil{
+    background-color: azure;
+    width: 400px;
+    float: left;
+    margin-left: 15px;
+}
+.QnSofi{
+    background-color: aquamarine;
+    width: 335px;
+    float: left;
+
+}
+.Características{
+    background-color: cornflowerblue;
+    width: 400px;
+    float: left;
+    margin-left: 30px;
+}
+.ImgSoc{
+    margin-top: -150px;
+}
+.VidSoc{
+    margin-left: 350px;
+    margin-top: -1000px;
+}
+.ContribucionesPensa{
+    background-color: azure;
+    margin-top: 500px;
+    width: 335px;
+}
+.videoSoc{
+    margin-left: 350px;
+}

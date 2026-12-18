@@ -1,0 +1,28 @@
+body{
+    background-color: rgb(247, 217, 84);
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    width: 630px;
+}
+
+.Título{
+    background-color: rgb(157, 233, 233);
+    width: 630px;
+    text-decoration: underline;
+}
+a{
+    text-decoration: none;
+    color: rgb(24, 20, 230);
+    font-size: 20px;
+}
+a:hover{
+    color: aliceblue;
+    cursor: default;
+}
+.bibliografia{
+    background-color: antiquewhite;
+}
+.Compra{
+    text-decoration: underline;
+}

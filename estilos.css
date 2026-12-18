@@ -1,0 +1,37 @@
+.Biografia{
+    background-color: rgb(228, 142, 142);
+    width: 200px;
+    float: left;
+    margin-right: 15px;
+}
+
+.Objetivos{
+    background-color: rgb(90, 252, 139);
+    width: 200px;
+    float: left;
+    margin-right: 15px;
+}
+#nuevo{
+    background-color: rgb(230, 139, 248);
+}
+.QueEst{
+    background-color: cadetblue;
+    width: 200px;   
+    float: left;
+}
+.PasosEstudiar{
+    background-color: rgb(79, 182, 241);
+    width: 630px;
+    margin-top: 350px;
+}
+.Glosario{
+    background-color: beige;
+    width: 630px;
+}
+.inicio{
+    background-color: rgb(243, 82, 82);
+    width: 48px;
+}
+.SocSof{
+    margin-top: px;
+}

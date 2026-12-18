@@ -1,0 +1,75 @@
+body{
+    background-color: rgb(247, 217, 84);
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    width: 815px;
+}
+.platon{
+    background-color: #fff385;
+    width: 135px;
+    text-decoration: underline;
+}
+.IntroPla{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+    font-weight: normal;
+}
+.TIdeas{
+     font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+    font-weight: normal;
+}
+.TCono{
+     font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+    font-weight: normal;
+}
+.Antrop{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+    font-weight: normal;
+}
+.Etica{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+    font-weight: normal;
+}
+.Politica{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+    font-weight: normal;
+}
+.TID{
+    background-color: aliceblue;
+    float: left;
+    width: 400px;
+}
+.TCo{
+    background-color: aquamarine;
+    float: left;
+    width: 400px;
+    margin-left: 15px;
+}
+.Ant{
+    background-color: chocolate;
+    width: 815px;
+    margin-top: 350px;
+}
+.et{
+    background-color: darkcyan;
+    float: left;
+    width: 400px;
+}
+.Pol{
+    background-color: darkgrey;
+    float: left;
+    width: 400px;
+    margin-left: 15px;
+}
+.imgPlaton{
+    margin-top: 10px;
+}
+.video{
+    background-color: darkgray;
+}
